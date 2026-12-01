@@ -28,3 +28,6 @@ set-proxy.fish
 
 mprisence/.config/mprisence/config.toml
 
+# Tmux plugins (managed by tpm)
+tmux/.config/tmux/plugins/
+
