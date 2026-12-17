@@ -60,8 +60,7 @@ hl.bind(mainMod .. " + mouse_up", hl.dsp.focus({ workspace = "e-1" }))
 hl.bind(mainMod .. " + mouse:272", hl.dsp.window.drag(), { mouse = true })
 hl.bind(mainMod .. " + mouse:273", hl.dsp.window.resize(), { mouse = true })
 
-hl.bind("SHIFT + F8", hl.dsp.exec_cmd('echo "toggle_record" | nc -U -u -w0 /tmp/macro_bot.sock'))
-hl.bind("SHIFT + F9", hl.dsp.exec_cmd('echo "toggle_play" | nc -U -u -w0 /tmp/macro_bot.sock'))
-hl.bind("SHIFT + Escape", hl.dsp.exec_cmd('echo "exit" | nc -U -u -w0 /tmp/macro_bot.sock'))
+hl.bind(mainMod .. " + D", hl.dsp.exec_cmd("xdg-open obsidian://daily"))
 
 hl.bind("F9", hl.dsp.pass({ window = "class:^(com\\.obsproject\\.Studio)$" }))
+

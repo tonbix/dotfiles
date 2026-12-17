@@ -1,5 +1,5 @@
 local parsers = {
-    "svelte", "html", "css", "javascript", "typescript", "tsx", "json",
+    "svelte", "html", "css", "javascript", "typescript", "tsx", "json", "python",
     "lua", "vim", "vimdoc", "query", "bash", "markdown", "markdown_inline", "yaml", "toml",
 }
 

@@ -8,6 +8,7 @@ require("mason-lspconfig").setup({
         "cssls",
         "lua_ls",
         "harper_ls",
+        "pyright",
     },
 })
 

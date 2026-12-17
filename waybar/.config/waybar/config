@@ -46,8 +46,7 @@
     "clock": {
         "locale": "ru_RU.UTF-8",
         "interval": 1,
-        "format": "<b>{:%H:%M:%S}</b>",
-        "format-alt": "<b>{:%H:%M:%S %d/%m/%y}</b>",
+        "format": "<b>{:%H:%M:%S %d/%m/%y}</b>",
         "tooltip-format": "<small>{calendar}</small>",
         "calendar": {
             "mode":			"year",
